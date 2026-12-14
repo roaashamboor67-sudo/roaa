@@ -1,0 +1,21 @@
+CLEANING DONE
+Duplicates removed: 7 (ids 1039, 1062, 1063, 1064, 1065, 1066, 1067)
+Standardized all dates to YYYY-MM-DD (expanding two-digit 74xx years), stripped currency symbols/spaces/comma decimals from revenue_last_year, normalized status values ("active"/"actif"/"yes" -> "active"; "inactive"/"inactif"/"no" -> "inactive"), unified planet spellings/accents/aliases (e.g., Bételgeuse V / betelgeuse 5 -> Betelgeuse V; Santraginus 5 -> Santraginus V; UMB / Ursa Minor β -> Ursa Minor Beta; Vogsphère -> Vogsphere; Han Wavel -> Han-Wavel; magrathéa -> Magrathea), and trimmed extra whitespace/all-caps formatting in client names and emails.
+
+ACTIVE CLIENTS TO FOLLOW UP
+id | Client | Planet |
+1007 | Gallery Arcturus | Betelgeuse V |
+1003 | Studio Zenith | Betelgeuse V |
+1020 | Studio Quasar | Ursa Minor Beta |
+1002 | Space Zenith | Betelgeuse V |
+1023 | Counter Zenith | Ursa Minor Beta |
+1053 | Workshop Eclipse | Han-Wavel |
+1054 | Boutique of the North | Han-Wavel |
+1022 | Space Comet | Ursa Minor Beta |
+1013 | Studio Celestial | Betelgeuse V |
+1017 | Decor Nebula | Ursa Minor Beta |
+
+RECOMMENDATIONS FOR MAREK
+1. Protect and prioritize high-value accounts across top-revenue planets: Anchor post-move account management around the top revenue-generating clients and high-yield worlds (Santraginus V, Vogsphere, Ursa Minor Beta, and Betelgeuse V), ensuring uninterrupted fulfillment and dedicated outreach during the Magrathea relocation.
+2. Run a structured re-engagement campaign for dormant active clients: Contact the 10 clients marked active that have placed no orders since before 7418 (especially those with missing contact details or zero/blank 7418 revenue) to confirm whether they remain active buyers or should be reclassified as inactive.
+3. Build local momentum on Magrathea while auditing inactive high-earners: Use the Magrathea headquarters move to deepen relationships with existing local accounts and evaluate whether high-revenue clients currently marked inactive on Magrathea and other planets can be won back with updated service terms.

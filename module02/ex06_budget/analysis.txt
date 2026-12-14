@@ -1,0 +1,216 @@
+1. SPENDING BY CATEGORY
+
+3 Months Ago
+- Income: €2,600.00 + €3,400.00 = €6,000.00
+  * Day 1: SALARY TRANSFER KUIPER STELLAR TRANSPORT (+€2,600.00)
+  * Day 1: SALARY TRANSFER LUMIO (+€3,400.00)
+- Housing & Utilities: €2,050.00 + €60.00 + €95.40 = -€2,205.40
+  * Day 5: DD VOGSPHERE LETTINGS RENT (-€2,050.00)
+  * Day 6: DD LIGHT CITY RESIDENCE PARKING (-€60.00)
+  * Day 6: DD LIGHT POWER ELECTRICITY (-€95.40)
+- Insurance: €42.00 + €38.00 + €54.00 = -€134.00
+  * Day 7: DD VOGON INSURANCE HOME (-€42.00)
+  * Day 8: DD TOWEL INSURANCE HOME CONTENTS (-€38.00)
+  * Day 8: DD TOWEL INSURANCE SPACECAR (-€54.00)
+- Telecom & Subscriptions: €35.00 + €50.00 + €12.99 + €12.99 + €9.99 + €45.00 = -€165.97
+  * Day 9: DD SUBETHA TELECOM BROADBAND (-€35.00)
+  * Day 9: DD SUBETHA TELECOM PLAN X2 (-€50.00)
+  * Day 12: DD STREAMGALAXY (-€12.99)
+  * Day 12: DD STREAMGALAXY (-€12.99)
+  * Day 15: DD BABEL MUSIC FAMILY (-€9.99)
+  * Day 15: DD ZAPHOD FITNESS CLUB LIGHT CITY (-€45.00)
+- Groceries & Food: €138.20 + €121.75 + €149.10 + €34.50 + €127.40 = -€570.95
+  * Day 4: CARD HYPERION SUPERMARKET (-€138.20)
+  * Day 11: CARD HYPERION SUPERMARKET (-€121.75)
+  * Day 18: CARD HYPERION SUPERMARKET (-€149.10)
+  * Day 20: CARD LIGHT CITY MARKET (-€34.50)
+  * Day 25: CARD HYPERION SUPERMARKET (-€127.40)
+- Transport & Fuel: €96.00 + €68.40 = -€164.40
+  * Day 10: CARD LIGHT CITY TRANSPORT PASS X2 (-€96.00)
+  * Day 27: CARD FUEL ORBITAL STATION 7 (-€68.40)
+- Leisure & Dining Out: €46.00 + €186.00 = -€232.00
+  * Day 13: CARD BLACK HOLE CINEMA (-€46.00)
+  * Day 19: CARD MILLIWAYS RESTAURANT (-€186.00)
+- Health: €23.80 = -€23.80
+  * Day 23: CARD LIGHT CITY CENTRAL PHARMACY (-€23.80)
+- Monthly Totals:
+  * Total Expenses: €2,205.40 + €134.00 + €165.97 + €570.95 + €164.40 + €232.00 + €23.80 = -€3,496.52
+  * Net Balance: €6,000.00 - €3,496.52 = +€2,503.48
+
+2 Months Ago
+- Income: €2,600.00 + €3,400.00 = €6,000.00
+  * Day 1: SALARY TRANSFER KUIPER STELLAR TRANSPORT (+€2,600.00)
+  * Day 1: SALARY TRANSFER LUMIO (+€3,400.00)
+- Housing & Utilities: €2,050.00 + €60.00 + €102.10 = -€2,212.10
+  * Day 5: DD VOGSPHERE LETTINGS RENT (-€2,050.00)
+  * Day 6: DD LIGHT CITY RESIDENCE PARKING (-€60.00)
+  * Day 6: DD LIGHT POWER ELECTRICITY (-€102.10)
+- Insurance: €42.00 + €38.00 + €54.00 = -€134.00
+  * Day 7: DD VOGON INSURANCE HOME (-€42.00)
+  * Day 8: DD TOWEL INSURANCE HOME CONTENTS (-€38.00)
+  * Day 8: DD TOWEL INSURANCE SPACECAR (-€54.00)
+- Telecom & Subscriptions: €35.00 + €50.00 + €12.99 + €12.99 + €9.99 + €45.00 = -€165.97
+  * Day 9: DD SUBETHA TELECOM BROADBAND (-€35.00)
+  * Day 9: DD SUBETHA TELECOM PLAN X2 (-€50.00)
+  * Day 12: DD STREAMGALAXY (-€12.99)
+  * Day 12: DD STREAMGALAXY (-€12.99)
+  * Day 15: DD BABEL MUSIC FAMILY (-€9.99)
+  * Day 15: DD ZAPHOD FITNESS CLUB LIGHT CITY (-€45.00)
+- Groceries & Food: €142.60 + €118.90 + €132.40 + €132.40 + €41.20 + €155.30 + €124.80 = -€847.60
+  * Day 1: CARD HYPERION SUPERMARKET (-€142.60)
+  * Day 8: CARD HYPERION SUPERMARKET (-€118.90)
+  * Day 14: CARD HYPERION SUPERMARKET (-€132.40)
+  * Day 14: CARD HYPERION SUPERMARKET (-€132.40)
+  * Day 20: CARD LIGHT CITY MARKET (-€41.20)
+  * Day 22: CARD HYPERION SUPERMARKET (-€155.30)
+  * Day 29: CARD HYPERION SUPERMARKET (-€124.80)
+- Transport & Fuel: €96.00 + €112.80 = -€208.80
+  * Day 10: CARD LIGHT CITY TRANSPORT PASS X2 (-€96.00)
+  * Day 27: CARD FUEL ORBITAL STATION 7 (-€112.80)
+- Leisure & Dining Out: €64.00 + €38.90 = -€102.90
+  * Day 17: CARD GIANT SHRIMPS WATER PARK (-€64.00)
+  * Day 24: CARD THE GUIDE BOOKSHOP (-€38.90)
+- Children & Education: €240.00 = -€240.00
+  * Day 3: CARD LITTLE VOGONS HOLIDAY CLUB (-€240.00)
+- Monthly Totals:
+  * Total Expenses: €2,212.10 + €134.00 + €165.97 + €847.60 + €208.80 + €102.90 + €240.00 = -€3,911.37
+  * Net Balance: €6,000.00 - €3,911.37 = +€2,088.63
+
+Last Month
+- Income: €2,600.00 + €3,400.00 = €6,000.00
+  * Day 1: SALARY TRANSFER KUIPER STELLAR TRANSPORT (+€2,600.00)
+  * Day 1: SALARY TRANSFER LUMIO (+€3,400.00)
+- Housing & Utilities: €2,050.00 + €60.00 + €88.60 = -€2,198.60
+  * Day 5: DD VOGSPHERE LETTINGS RENT (-€2,050.00)
+  * Day 6: DD LIGHT CITY RESIDENCE PARKING (-€60.00)
+  * Day 6: DD LIGHT POWER ELECTRICITY (-€88.60)
+- Insurance: €42.00 + €38.00 + €54.00 = -€134.00
+  * Day 7: DD VOGON INSURANCE HOME (-€42.00)
+  * Day 8: DD TOWEL INSURANCE HOME CONTENTS (-€38.00)
+  * Day 8: DD TOWEL INSURANCE SPACECAR (-€54.00)
+- Telecom & Subscriptions: €35.00 + €50.00 + €15.99 + €12.99 + €29.99 + €9.99 + €45.00 = -€198.96
+  * Day 9: DD SUBETHA TELECOM BROADBAND (-€35.00)
+  * Day 9: DD SUBETHA TELECOM PLAN X2 (-€50.00)
+  * Day 12: DD STREAMGALAXY (-€15.99)
+  * Day 12: DD STREAMGALAXY (-€12.99)
+  * Day 14: DD GALACTIC PRIME MONTHLY SUBSCRIPTION (-€29.99)
+  * Day 15: DD BABEL MUSIC FAMILY (-€9.99)
+  * Day 15: DD ZAPHOD FITNESS CLUB LIGHT CITY (-€45.00)
+- Groceries & Food: €136.70 + €128.35 + €147.90 + €34.50 + €131.15 = -€578.60
+  * Day 5: CARD HYPERION SUPERMARKET (-€136.70)
+  * Day 12: CARD HYPERION SUPERMARKET (-€128.35)
+  * Day 19: CARD HYPERION SUPERMARKET (-€147.90)
+  * Day 20: CARD LIGHT CITY MARKET (-€34.50)
+  * Day 26: CARD HYPERION SUPERMARKET (-€131.15)
+- Transport & Fuel: €96.00 + €68.40 = -€164.40
+  * Day 10: CARD LIGHT CITY TRANSPORT PASS X2 (-€96.00)
+  * Day 27: CARD FUEL ORBITAL STATION 7 (-€68.40)
+- Leisure & Dining Out: €72.00 = -€72.00
+  * Day 21: CARD RESTAURANT AT THE END OF THE UNIVERSE (-€72.00)
+- Children & Education: €87.60 + €110.00 = -€197.60
+  * Day 2: CARD ARCTURUS STATIONERY SCHOOL SUPPLIES (-€87.60)
+  * Day 3: DD LIGHT CITY SCHOOL CANTEEN (-€110.00)
+- Health: €15.40 = -€15.40
+  * Day 24: CARD LIGHT CITY CENTRAL PHARMACY (-€15.40)
+- Moving / One-off: €54.90 = -€54.90
+  * Day 16: CARD BRICO-STELLAR MOVING BOXES (-€54.90)
+- Monthly Totals:
+  * Total Expenses: €2,198.60 + €134.00 + €198.96 + €578.60 + €164.40 + €72.00 + €197.60 + €15.40 + €54.90 = -€3,614.46
+  * Net Balance: €6,000.00 - €3,614.46 = +€2,385.54
+
+Summary Comparison Table:
+- Income: 3m ago €6,000.00 | 2m ago €6,000.00 | Last month €6,000.00 | 3-Month Total €18,000.00
+- Housing & Utilities: 3m ago -€2,205.40 | 2m ago -€2,212.10 | Last month -€2,198.60 | 3-Month Total -€6,616.10
+- Insurance: 3m ago -€134.00 | 2m ago -€134.00 | Last month -€134.00 | 3-Month Total -€402.00
+- Telecom & Subscriptions: 3m ago -€165.97 | 2m ago -€165.97 | Last month -€198.96 | 3-Month Total -€530.90
+- Groceries & Food: 3m ago -€570.95 | 2m ago -€847.60 | Last month -€578.60 | 3-Month Total -€1,997.15
+- Transport & Fuel: 3m ago -€164.40 | 2m ago -€208.80 | Last month -€164.40 | 3-Month Total -€537.60
+- Leisure & Dining Out: 3m ago -€232.00 | 2m ago -€102.90 | Last month -€72.00 | 3-Month Total -€406.90
+- Children & Education: 3m ago €0.00 | 2m ago -€240.00 | Last month -€197.60 | 3-Month Total -€437.60
+- Health: 3m ago -€23.80 | 2m ago €0.00 | Last month -€15.40 | 3-Month Total -€39.20
+- Moving / One-off: 3m ago €0.00 | 2m ago €0.00 | Last month -€54.90 | 3-Month Total -€54.90
+- Total Expenses: 3m ago -€3,496.52 | 2m ago -€3,911.37 | Last month -€3,614.46 | 3-Month Total -€11,022.35
+- Net Balance: 3m ago +€2,503.48 | 2m ago +€2,088.63 | Last month +€2,385.54 | 3-Month Total +€6,977.65
+
+
+2. ANOMALIES
+
+1. Duplicate / Double-Billed Streaming Subscription (DD STREAMGALAXY)
+   - Dates & Amounts:
+     * 3 months ago, Day 12: -€12.99 and -€12.99 (billed twice on the same day)
+     * 2 months ago, Day 12: -€12.99 and -€12.99 (billed twice on the same day)
+     * Last month, Day 12: -€15.99 and -€12.99 (billed twice on the same day, with one subscription increasing by €3.00)
+   - What is wrong: The household is being charged twice every month on the 12th for DD STREAMGALAXY, and last month one of the two direct debits also jumped from €12.99 to €15.99 without eliminating the duplicate charge.
+
+2. Duplicate Supermarket Card Charge (CARD HYPERION SUPERMARKET)
+   - Date & Amount: 2 months ago, Day 14: -€132.40 and -€132.40 (two identical charges on the same day)
+   - What is wrong: Every other week shows a single weekly shop at Hyperion Supermarket. On Day 14 of "2 months ago," the exact same amount (-€132.40) was debited twice on the same day, indicating a duplicate card processing error (and inflating that month's groceries by €132.40).
+
+3. Overlapping / Duplicate Home Insurance Policies (VOGON INSURANCE vs. TOWEL INSURANCE)
+   - Dates & Amounts: Every month on Day 7 (DD VOGON INSURANCE HOME, -€42.00) and Day 8 (DD TOWEL INSURANCE HOME CONTENTS, -€38.00)
+   - What is wrong: Two separate insurers are debiting the account every month for home coverage (HOME and HOME CONTENTS). Especially ahead of moving out of the Light City rental, these policies likely overlap and need to be consolidated or cancelled.
+
+4. New Unexplained Subscription Added Recently (DD GALACTIC PRIME MONTHLY SUBSCRIPTION)
+   - Date & Amount: Last month, Day 14: -€29.99
+   - What is wrong: This recurring direct debit did not exist 3 months ago or 2 months ago and suddenly appeared last month (potentially a free trial that converted into a paid monthly plan).
+
+5. Location-Tied Subscriptions & Expenses to Cancel Upon Moving to Magrathea
+   - Dates & Amounts: Recurring monthly charges tied specifically to Light City:
+     * Day 6: DD LIGHT CITY RESIDENCE PARKING (-€60.00/month)
+     * Day 10: CARD LIGHT CITY TRANSPORT PASS X2 (-€96.00/month)
+     * Day 15: DD ZAPHOD FITNESS CLUB LIGHT CITY (-€45.00/month)
+     * Day 3 (Last month): DD LIGHT CITY SCHOOL CANTEEN (-€110.00)
+   - What is wrong: Once the household relocates to Magrathea (where the new €1,650 rent also includes charges), keeping Light City parking, transit passes, gym membership, and school canteen direct debits active would result in paying for unused local services.
+
+
+3. SAVINGS (Annualized 12-Month Projections)
+
+1. Eliminate Duplicate DD STREAMGALAXY Direct Debits
+   - Action: Stop the recurring duplicate charge on Day 12 (DD STREAMGALAXY was billed twice every month: €12.99 + €12.99 in months 3 and 2 ago, and €15.99 + €12.99 last month).
+   - 12-Month Calculation (keeping a single €12.99/month plan and cancelling the duplicate €12.99/month charge):
+     * Monthly savings: €12.99
+     * Annual calculation: €12.99 x 12 = €155.88 / year
+     * (Note: If cancelling the higher duplicate €15.99/month charge instead: €15.99 x 12 = €191.88 / year; if both duplicate charges were unauthorized and both are cancelled: (€15.99 + €12.99) x 12 = €28.98 x 12 = €347.76 / year.)
+
+2. Cancel Location-Tied Light City Subscriptions & Services After Moving to Magrathea
+   - Action: Cancel recurring Light City direct debits and passes that no longer apply once relocated to Magrathea:
+     * DD LIGHT CITY RESIDENCE PARKING (€60.00/month)
+     * CARD LIGHT CITY TRANSPORT PASS X2 (€96.00/month)
+     * DD ZAPHOD FITNESS CLUB LIGHT CITY (€45.00/month)
+   - 12-Month Calculation (recurring monthly items):
+     * Monthly savings: €60.00 + €96.00 + €45.00 = €201.00 / month
+     * Annual calculation: €201.00 x 12 = €2,412.00 / year
+     * (Note: If DD LIGHT CITY SCHOOL CANTEEN at €110.00/month is also discontinued upon relocating, monthly savings rise to €201.00 + €110.00 = €311.00/month, or €311.00 x 12 = €3,732.00 / year.)
+
+3. Lower Monthly Rent by Moving to Magrathea (and Audit Overlapping Subscriptions/Insurance)
+   - Action: Reduce monthly rent from the current DD VOGSPHERE LETTINGS RENT (€2,050.00/month) to the new Magrathea rent (€1,650.00/month, including charges).
+   - 12-Month Calculation (rent reduction alone):
+     * Monthly savings: €2,050.00 - €1,650.00 = €400.00 / month
+     * Annual calculation: €400.00 x 12 = €4,800.00 / year
+     * (Bonus cleanup if paired with auditing the €29.99/month DD GALACTIC PRIME MONTHLY SUBSCRIPTION added last month or consolidating overlapping home insurance DD TOWEL INSURANCE HOME CONTENTS at €38.00/month: adding €29.99/month saves an extra €29.99 x 12 = €359.88 / year, and consolidating the €38.00/month contents policy saves €38.00 x 12 = €456.00 / year.)
+
+12-Month Savings Summary:
+- 1. Cancel Duplicate DD STREAMGALAXY: €12.99/mo | €12.99 x 12 = €155.88/yr
+- 2. Cancel Light City Parking, Transit & Gym: €201.00/mo | €201.00 x 12 = €2,412.00/yr
+- 3. Magrathea Rent Reduction (€2,050 -> €1,650): €400.00/mo | €400.00 x 12 = €4,800.00/yr
+- Combined Base Annual Savings: €613.99/mo | €613.99 x 12 = €7,367.88/yr
+
+
+4. MONTHLY BUDGET ON MAGRATHEA
+
+Projected Monthly Income: €6,000.00 (€2,600.00 + €3,400.00)
+
+Projected Monthly Budget Line Items:
+1. Housing (Magrathea Rent): -€1,650.00 — Fixed rent including charges; replaces Light City rent (€2,050.00), parking (€60.00), and electricity (~€95.40 avg).
+2. Insurance: -€96.00 — Keeps Vogon Insurance Home (€42.00) + Towel Insurance Spacecar (€54.00); removes duplicate Towel Insurance Home Contents (€38.00).
+3. Telecom & Subscriptions: -€107.98 — Keeps Subetha Broadband (€35.00), Subetha Plan x2 (€50.00), single StreamGalaxy (€12.99), and Babel Music Family (€9.99); removes duplicate StreamGalaxy (€12.99/€15.99), Light City gym (€45.00), and Galactic Prime (€29.99).
+4. Groceries & Food: -€621.58 — 3-month average after excluding the €132.40 duplicate Hyperion charge ((€570.95 + €715.20 + €578.60) / 3).
+5. Transport & Fuel: -€83.20 — Cancels Light City Transport Pass x2 (€96.00); keeps 3-month average fuel ((€68.40 + €112.80 + €68.40) / 3).
+6. Leisure & Dining Out: -€135.63 — 3-month average across cinema, dining, water park, and bookshop ((€232.00 + €102.90 + €72.00) / 3).
+7. Children & Education: -€100.00 — Replaces Light City school canteen (€110.00) and one-off supplies (€87.60) with a modest placeholder for Magrathea school/activities.
+8. Health (Pharmacy): -€13.07 — 3-month pharmacy average ((€23.80 + €0.00 + €15.40) / 3).
+9. Relocation & Contingency Buffer: -€100.00 — Replaces one-off moving boxes (€54.90) with a monthly buffer for settling-in or unexpected Magrathea expenses.
+
+Budget Addition & Net Surplus Verification:
+- Total Monthly Expenses: €1,650.00 + €96.00 + €107.98 + €621.58 + €83.20 + €135.63 + €100.00 + €13.07 + €100.00 = -€2,907.46
+- Projected Monthly Surplus: €6,000.00 - €2,907.46 = +€3,092.54 / month (or +€37,110.48 / year if sustained over 12 months)

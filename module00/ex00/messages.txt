@@ -1,0 +1,57 @@
+MODULE 00:
+EXERCISE 00:
+
+MESSAGE 1:
+
+- Tool used: Gemini.
+ 
+- Original prompt: write an email for my boss
+
+- Result: It sent me an email without including the specific details or content,
+  leaving blank spaces for me to fill it.
+
+- Improved prompt: Write an email for my manager and ask him about  how Lumio's move
+  to Magrathea will work (exact date and time, what everyone has to prepare, what 
+  is covered…)  
+
+- Result: It rewrote the email, including all the details.
+
+- What made the difference: Giving more details about me and the email content.
+
+
+MESSAGE 2:
+
+- Tool used: Gemini
+
+- Original prompt: Dinner idea
+
+- Result: It game me several ideas, depending on the type of dinner I prefer.
+
+- Improved prompt: Give me  a dinner idea, meal for your household of 4, including 2 children,
+  quick to make between two moving boxes
+
+- Result: It gave me an idea for a dinner dish, including the preparation time,
+  ingredients, and instructions on how to prepare it.
+
+- What made the difference: Informing him of the number of us and the time we have
+  available to prepare dinner
+
+MESSAGE 3:
+
+- Tool used: Gemini
+
+- Original prompt: explain pensions
+
+- Result: First, it explained to me in general terms, what a retirement pensions,
+  and then it began by explaining to me how a traditional pension works and how i
+  became eligible for it and explained to me the main types of retirement systems 
+  and advantages and disadvantages.
+
+- Improved prompt: I want to explain pension simply to my 9-year-old, who is asking me why their grandmother
+  doesn't work any more
+
+- Result: It explained it to me as if I were a child, using the example of a piggy
+  bank to illustrate how retirement works.
+
+- What made the difference: Explaining to him that I want to present the topic in a way that a child could understand.
+
